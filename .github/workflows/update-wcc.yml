@@ -1,0 +1,35 @@
+name: Update World Chess Championship feed
+on:
+  schedule:
+    - cron: '3-58/5 13-23 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: world-chess-championship
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Retrieve official results and broadcasts
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node scripts/update-wcc.mjs
+      - name: Publish changed data only
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add wcc-broadcast.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Update championship feed'
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
