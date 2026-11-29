@@ -9746,9 +9746,11 @@ function initTopBalls(){
 
   /* GTA cash balls, keeping the original two-ball collision physics. */
   const state = balls.map((el, index) => {
-    const pumpkinImg = document.createElement('span');
-    pumpkinImg.className = 'gta-money-ball';
-    pumpkinImg.textContent = '❄';
+    const pumpkinImg = document.createElement('img');
+    pumpkinImg.className = 'top-ball-pumpkin';
+    pumpkinImg.src = top.querySelector('#christmasBell img').src;
+    pumpkinImg.alt = '';
+    pumpkinImg.draggable = false;
     pumpkinImg.setAttribute('aria-hidden', 'true');
     el.replaceChildren(pumpkinImg);
 
