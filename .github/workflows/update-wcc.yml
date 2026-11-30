@@ -2,6 +2,7 @@ name: Update World Chess Championship feed
 on:
   schedule:
     - cron: '3-58/5 13-23 * * *'
+    - cron: '13 0-12 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,6 +19,8 @@ jobs:
         with:
           node-version: '24'
       - name: Retrieve official results and broadcasts
+        id: retrieve
+        continue-on-error: true
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: node scripts/update-wcc.mjs
@@ -33,3 +36,6 @@ jobs:
             sleep 5
           done
           exit 1
+      - name: Report feed retrieval failure
+        if: steps.retrieve.outcome == 'failure'
+        run: exit 1
