@@ -1,9 +1,49 @@
 {
-  "results": {},
+  "results": {
+    "6": "0-1"
+  },
   "games": {
     "6": {
       "id": "JPYZfFw7EFo",
       "status": "upcoming"
+    }
+  },
+  "schedule": {
+    "6": {
+      "id": "b0ACq4LF",
+      "start": 1796047200000
+    },
+    "7": {
+      "id": "OZYNuhhF",
+      "start": 1796220000000
+    },
+    "8": {
+      "id": "K9grUNXr",
+      "start": 1796306400000
+    },
+    "9": {
+      "id": "gBI5kKDi",
+      "start": 1796392800000
+    },
+    "10": {
+      "id": "NhfhTSep",
+      "start": 1796565600000
+    },
+    "11": {
+      "id": "bAU22Apj",
+      "start": 1796652000000
+    },
+    "12": {
+      "id": "vRbnvNEi",
+      "start": 1796738400000
+    },
+    "13": {
+      "id": "S4C6oJ1k",
+      "start": 1796911200000
+    },
+    "14": {
+      "id": "MDkKXuQD",
+      "start": 1796997600000
     }
   }
 }
