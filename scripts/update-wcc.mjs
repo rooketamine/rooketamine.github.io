@@ -22,35 +22,42 @@ function matches(item,n){
   const t=item?.snippet?.title||'';
   return item?.snippet?.channelId===channel&&/world[\s-]+(?:chess[\s-]+)?championship/i.test(t)&&new RegExp('\\b(?:game|round|day)\\s*[-#:]?\\s*0?'+n+'\\b','i').test(t);
 }
-function timed(item,r){const d=item?.liveStreamingDetails||{};const t=Date.parse(d.scheduledStartTime||d.actualStartTime||'');return Number.isFinite(t)&&Math.abs(t-r.start)<3*3600000}
+function timed(item,r){const d=item?.liveStreamingDetails||{};const t=Date.parse(d.scheduledStartTime||d.actualStartTime||'');return Number.isFinite(t)&&Math.abs(t-r.start)<=6*3600000}
 function active(item){return !!item?.liveStreamingDetails&&!item.liveStreamingDetails.actualEndTime&&['live','upcoming'].includes(item.snippet?.liveBroadcastContent)}
-if(current&&s<7.5&&g<7.5&&now>=current.start-3600000&&now<=current.start+10*3600000){
-  const n=current.n;
-  if(!key)problem('YOUTUBE_API_KEY is missing');
-  else try{
-    let id=data.games[n]?.id,item=null;
-    if(id){
-      const saved=(await yt('videos',{part:'snippet,liveStreamingDetails',id})).items?.[0];
-      if(saved&&matches(saved,n)&&timed(saved,current))item=saved;
-      else console.warn('Saved video could not be verified for game '+n+'; retaining it while searching');
-    }
-    if(!active(item)){
-      data.discovery??={};
-      const previous=Number(data.discovery[n])||0;
-      if(now-previous>=10*60000){
-        data.discovery[n]=now;
-        const found=await yt('search',{part:'snippet',channelId:channel,type:'video',q:'world championship',order:'date',maxResults:'50'});
-        const candidates=(found.items||[]).filter(x=>matches(x,n)&&['upcoming','live'].includes(x.snippet?.liveBroadcastContent)).map(x=>x.id?.videoId).filter(x=>/^[A-Za-z0-9_-]{11}$/.test(x||''));
-        if(candidates.length){
-          const videos=(await yt('videos',{part:'snippet,liveStreamingDetails',id:[...new Set(candidates)].join(',')})).items||[];
-          const foundVideo=videos.filter(x=>matches(x,n)&&timed(x,current)&&active(x)).sort((a,b)=>Number(!!b.liveStreamingDetails.actualStartTime)-Number(!!a.liveStreamingDetails.actualStartTime))[0];
-          if(foundVideo){item=foundVideo;id=foundVideo.id}
+const eligible=s<7.5&&g<7.5?rounds.filter(r=>!valid(data.results[r.n])&&now>=r.start-36*3600000&&now<=r.start+10*3600000):[];
+console.log('Broadcast check '+new Date(now).toISOString()+'; eligible games: '+(eligible.map(r=>r.n).join(', ')||'none'));
+if(eligible.length&&!key)problem('YOUTUBE_API_KEY is missing');
+if(eligible.length&&key){
+  const ids=new Set(eligible.map(r=>data.games[r.n]?.id).filter(x=>/^[A-Za-z0-9_-]{11}$/.test(x||'')));
+  try{
+    const uploads=await yt('playlistItems',{part:'contentDetails',playlistId:'UU'+channel.slice(2),maxResults:'50'});
+    for(const x of uploads.items||[]){const id=x.contentDetails?.videoId;if(/^[A-Za-z0-9_-]{11}$/.test(id||''))ids.add(id)}
+    console.log('Checked official channel uploads: '+ids.size+' candidate IDs');
+  }catch(e){console.warn('Uploads unavailable: '+e.message)}
+  let videos=[];
+  try{
+    const list=[...ids];for(let i=0;i<list.length;i+=50)videos.push(...((await yt('videos',{part:'snippet,liveStreamingDetails',id:list.slice(i,i+50).join(',')})).items||[]));
+  }catch(e){problem('Video details unavailable: '+e.message)}
+  for(const round of eligible){
+    const n=round.n;
+    try{
+      const choose=items=>items.filter(x=>matches(x,n)&&timed(x,round)&&active(x)).sort((a,b)=>Number(!!b.liveStreamingDetails.actualStartTime)-Number(!!a.liveStreamingDetails.actualStartTime))[0];
+      let item=choose(videos);
+      if(!item){
+        data.discovery??={};
+        const interval=now<round.start-2*3600000?60*60000:30*60000;
+        if(now-(Number(data.discovery[n])||0)>=interval){
+          data.discovery[n]=now;
+          console.log('Searching YouTube for game '+n);
+          const found=await yt('search',{part:'snippet',channelId:channel,type:'video',q:'world championship game '+n,maxResults:'50',order:'relevance'});
+          const candidates=[...new Set((found.items||[]).filter(x=>matches(x,n)).map(x=>x.id?.videoId).filter(x=>/^[A-Za-z0-9_-]{11}$/.test(x||'')))];
+          if(candidates.length)item=choose((await yt('videos',{part:'snippet,liveStreamingDetails',id:candidates.join(',')})).items||[]);
         }
-        if(!active(item))console.warn('No verified active or upcoming broadcast found for game '+n+'; existing link or Chess.com fallback retained');
       }
-    }
-    if(id&&item){const details=item.liveStreamingDetails||{};data.games[n]={id,status:details.actualEndTime?'ended':details.actualStartTime?'live':'upcoming'};console.log('Game '+n+' broadcast verified: '+data.games[n].status)}
-  }catch(e){problem('YouTube discovery failed; retaining previous verified link: '+e.message)}
+      if(item){data.games[n]={id:item.id,status:item.liveStreamingDetails.actualStartTime?'live':'upcoming'};console.log('Game '+n+' verified: '+data.games[n].status+' '+item.id)}
+      else console.warn('Game '+n+': no verified active broadcast yet; retaining existing ID and channel fallback');
+    }catch(e){problem('YouTube discovery failed for game '+n+': '+e.message)}
+  }
 }
 if(JSON.stringify(data)!==original)await fs.writeFile(file,JSON.stringify(data,null,2)+'\n');
 
