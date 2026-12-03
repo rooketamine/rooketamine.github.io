@@ -9543,7 +9543,7 @@ function hydrateMcaAvatars(){
   });
 }
 
-function mcaTitleBadge(player, podium = false){const custom=String(player.username||'').toLowerCase()==='rooketamine';const title=custom?'BM':String(player.title||'').toUpperCase();if(!custom&&!/^(GM|IM|FM|CM|WGM|WIM|WFM|WCM|NM|WNM)$/.test(title))return '';return '<span class="master-players-chess-title'+(podium?' mca-podium-title':'')+'"'+(custom?' title="BM (Blunder Master) - unofficial club title" aria-label="BM, unofficial club title"':' aria-label="Chess title '+title+'"')+'>'+title+'</span>';}
+function mcaTitleBadge(player, podium = false){const title=String(player.title||'').toUpperCase();if(!/^(GM|IM|FM|CM|WGM|WIM|WFM|WCM|NM|WNM)$/.test(title))return '';return '<span class="master-players-chess-title'+(podium?' mca-podium-title':'')+'" aria-label="Chess title '+title+'">'+title+'</span>';}
 function drawMcaPodium(){
   const podium = document.getElementById('mcaPodium');
   if(!podium) return;
