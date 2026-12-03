@@ -8,6 +8,8 @@ const INPUT_DIRECTORY = process.env.MCA_RESULTS_DIR || path.join(REPO_ROOT, 'dat
 const OUTPUT_FILE = process.env.MCA_OUTPUT_FILE || path.join(REPO_ROOT, 'mca-lifetime-points.json');
 const CLUB_NAME = 'Blundering Buddies';
 const CLUB_KEY = CLUB_NAME.toLocaleLowerCase('en-US');
+const VALID_TITLES = new Set(['GM','IM','FM','CM','WGM','WIM','WFM','WCM','NM','WNM']);
+function normalizeTitle(value) { const title = String(value ?? '').trim().toUpperCase(); return VALID_TITLES.has(title) ? title : ''; }
 
 // Chess.com's result export contains a player table followed by a second,
 // unrelated club-summary table. Parse CSV quoting correctly and stop at the
@@ -96,7 +98,7 @@ function parseEvent(csv, filename) {
     if (!username || !/^\d+$/.test(rawScore ?? '')) {
       throw new Error(`${filename}: invalid username or score at CSV record ${rowNumber + 1}`);
     }
-    clubRows.push({ username, club: CLUB_NAME, points: Number(rawScore), status });
+    clubRows.push({ username, club: CLUB_NAME, points: Number(rawScore), status, title: normalizeTitle(fields[indexOf('Title')]) });
   }
 
   if (!inClubSummary) throw new Error(`${filename}: expected Chess.com club-summary section was not found`);
@@ -117,10 +119,10 @@ function parseEvent(csv, filename) {
   }
 
   const players = new Map();
-  for (const { username, club, points } of selected) {
+  for (const { username, club, points, title } of selected) {
     const key = username.toLocaleLowerCase('en-US');
     if (players.has(key)) throw new Error(`${filename}: duplicate player ${username}`);
-    players.set(key, { username, club, points });
+    players.set(key, { username, club, points, title });
   }
   return { players: [...players.values()], clubSummaryPoints };
 }
@@ -207,6 +209,7 @@ async function main() {
         mcasPlayed: 0,
         eventPoints: []
       };
+      if (player.title) record.title = player.title;
       record.points += player.points;
       record.mcasPlayed += 1;
       record.eventPoints.push({ arenaId: eventId, points: player.points });
@@ -226,7 +229,7 @@ async function main() {
     playersTracked: mostRecent.players,
     totalPoints: mostRecent.points,
     players: [...eventPlayers.get(mostRecent.arenaId)]
-      .map(({username, points}) => ({ username, points, mcasPlayed: 1 }))
+      .map(({username, points, title}) => ({ username, points, mcasPlayed: 1, title: title || leaderboard.get(username.toLocaleLowerCase('en-US'))?.title || '' }))
       .sort((a, b) => b.points - a.points || a.username.localeCompare(b.username))
   };
 

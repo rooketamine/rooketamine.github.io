@@ -8812,7 +8812,7 @@ html,body,.sb,.sb:hover,.inner{background:#0b1912!important;background-image:non
 #wccSection .wcc-player .master-players-chess-title{display:block!important;flex:none!important;box-sizing:border-box;background:#7c2929!important;background-image:none!important;color:#fff!important;border:0!important;border-radius:1.5px;padding:1px;margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Helvetica,Arial,sans-serif!important;font-size:9px!important;font-weight:600!important;line-height:12px!important;letter-spacing:normal!important;text-transform:none!important;text-shadow:none!important;box-shadow:none!important;white-space:nowrap;text-align:center}
 @container (max-width:170px){#wccSection .wcc-player-link{font-size:11px}}
 </style>
-</head>
+<style id="mca-title-styles">#mcaLifetime .master-players-chess-title{display:inline-block;flex:none;box-sizing:border-box;background:#7c2929;color:#fff;border:0;border-radius:1.5px;padding:1px 3px;margin:0 3px 0 0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,Helvetica,Arial,sans-serif;font-size:10px;font-weight:600;line-height:12px;letter-spacing:normal;text-transform:none;text-shadow:none;box-shadow:none;white-space:nowrap;text-align:center;vertical-align:baseline}#mcaPodium .mca-podium-title{display:block;margin:0 0 2px;line-height:12px}</style></head>
 
 <body>
 <div class="sb">
@@ -9543,6 +9543,7 @@ function hydrateMcaAvatars(){
   });
 }
 
+function mcaTitleBadge(player, podium = false){const title=String(player.title||'').toUpperCase();if(!/^(GM|IM|FM|CM|WGM|WIM|WFM|WCM|NM|WNM)$/.test(title))return '';return '<span class="master-players-chess-title'+(podium?' mca-podium-title':'')+'" aria-label="Chess title '+title+'">'+title+'</span>';}
 function drawMcaPodium(){
   const podium = document.getElementById('mcaPodium');
   if(!podium) return;
@@ -9561,6 +9562,7 @@ function drawMcaPodium(){
       <div class="yw-photo-ring"><div class="yw-rank-tag">${rank}</div>
         <img class="yw-photo" data-mca-avatar="${username}" src="${getFallbackAvatar()}"
              alt="${username} profile picture" onerror="this.onerror=null;this.src='${getFallbackAvatar()}'"></div>
+      ${mcaTitleBadge(player,true)}
       <div class="yw-name">@${username}</div>
       <div class="yw-bar"><span class="yw-bar-score"><span class="yw-bar-num">${player.points.toLocaleString('en-US')}</span><span class="yw-bar-pts">pts</span></span></div>
     </a>`;
@@ -9583,7 +9585,7 @@ function drawMcaResults(){
     return `<a class="mca-row" href="${mcaProfileUrl(player.username)}" target="_blank" rel="noopener noreferrer"
                  title="${mcaActiveView === 'latest' ? 'This MCA' : player.mcasPlayed + ' MCAs played'}" aria-label="Rank ${rank}, ${name}, ${player.points} points">
       <span class="mca-place">#${rank}</span>
-      <span class="mca-identity"><span class="mca-player-name">${name}</span><span class="mca-appearances">${mcaActiveView === 'latest' ? 'This MCA' : player.mcasPlayed + ' ' + (player.mcasPlayed === 1 ? 'MCA' : 'MCAs') + ' played'}</span></span>
+      <span class="mca-identity"><span class="mca-player-name">${mcaTitleBadge(player)}${name}</span><span class="mca-appearances">${mcaActiveView === 'latest' ? 'This MCA' : player.mcasPlayed + ' ' + (player.mcasPlayed === 1 ? 'MCA' : 'MCAs') + ' played'}</span></span>
       <span class="mca-player-score">${player.points.toLocaleString('en-US')} <small>pts</small></span>
     </a>`;
   }).join('') : '<p class="mca-empty">No player found. Try another username.</p>';
