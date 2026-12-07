@@ -20,9 +20,12 @@ async function yt(endpoint,params){
 }
 function matches(item,n){
   const t=item?.snippet?.title||'';
-  return item?.snippet?.channelId===channel&&/world[\s-]+(?:chess[\s-]+)?championship/i.test(t)&&new RegExp('\\b(?:game|round|day)\\s*[-#:]?\\s*0?'+n+'\\b','i').test(t);
+  if(item?.snippet?.channelId!==channel||!/world[\s-]+(?:chess[\s-]+)?championship/i.test(t))return false;
+  const labels=[...t.matchAll(/\b(?:game|round|day)\s*[-#:]?\s*0?(\d+)\b/gi)].map(m=>Number(m[1]));
+  if(labels.length)return labels.includes(n);
+  return /\bGukesh\b/i.test(t)&&/\bSindarov\b/i.test(t);
 }
-function timed(item,r){const d=item?.liveStreamingDetails||{};const t=Date.parse(d.scheduledStartTime||d.actualStartTime||'');return Number.isFinite(t)&&Math.abs(t-r.start)<=6*3600000}
+function timed(item,r){const d=item?.liveStreamingDetails||{};const t=Date.parse(d.scheduledStartTime||d.actualStartTime||'');const hasRound=/\b(?:game|round|day)\s*[-#:]?\s*\d+/i.test(item?.snippet?.title||'');return Number.isFinite(t)&&Math.abs(t-r.start)<=(hasRound?6:1.5)*3600000}
 function active(item){return !!item?.liveStreamingDetails&&!item.liveStreamingDetails.actualEndTime&&['live','upcoming'].includes(item.snippet?.liveBroadcastContent)}
 const eligible=s<7.5&&g<7.5?rounds.filter(r=>!valid(data.results[r.n])&&now>=r.start-36*3600000&&now<=r.start+10*3600000):[];
 console.log('Broadcast check '+new Date(now).toISOString()+'; eligible games: '+(eligible.map(r=>r.n).join(', ')||'none'));
@@ -47,11 +50,11 @@ if(eligible.length&&key){
         data.discovery??={};
         const interval=now<round.start-2*3600000?60*60000:30*60000;
         if(now-(Number(data.discovery[n])||0)>=interval){
-          data.discovery[n]=now;
           console.log('Searching YouTube for game '+n);
-          const found=await yt('search',{part:'snippet',channelId:channel,type:'video',q:'world championship game '+n,maxResults:'50',order:'relevance'});
+          const found=await yt('search',{part:'snippet',channelId:channel,type:'video',q:'world championship Gukesh Sindarov game '+n,maxResults:'50',order:'relevance'});
           const candidates=[...new Set((found.items||[]).filter(x=>matches(x,n)).map(x=>x.id?.videoId).filter(x=>/^[A-Za-z0-9_-]{11}$/.test(x||'')))];
           if(candidates.length)item=choose((await yt('videos',{part:'snippet,liveStreamingDetails',id:candidates.join(',')})).items||[]);
+          data.discovery[n]=now;
         }
       }
       if(item){data.games[n]={id:item.id,status:item.liveStreamingDetails.actualStartTime?'live':'upcoming'};console.log('Game '+n+' verified: '+data.games[n].status+' '+item.id)}
