@@ -1,8 +1,6 @@
 name: Update World Chess Championship feed
 on:
-  schedule:
-    - cron: '3-58/5 13-23 * * *'
-    - cron: '13 0-12 * * *'
+  # Championship completed; retain manual runs for archival maintenance.
   workflow_dispatch:
 permissions:
   contents: write
