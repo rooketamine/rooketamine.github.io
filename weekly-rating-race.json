@@ -1,14 +1,14 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-17T00:03:31.607Z",
+  "updatedAt": "2026-12-17T05:51:05.796Z",
   "weekStartedAt": "2026-12-13T00:00:00.000Z",
   "weekEndsAt": "2026-12-20T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
   "minimumAccountAgeDays": 90,
   "minimumGamesPerCountedFormat": 100,
-  "checkedMembers": 5299,
-  "failedMembers": 8,
-  "eligibleMembers": 4881,
+  "checkedMembers": 5296,
+  "failedMembers": 11,
+  "eligibleMembers": 4882,
   "players": [
     {
       "username": "bullet_087",
@@ -41,6 +41,21 @@
       "bulletCurrentRating": null
     },
     {
+      "username": "abhishek_anand_mister",
+      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
+      "profileUrl": "https://www.chess.com/member/Abhishek_Anand_Mister",
+      "totalChange": 364,
+      "rapidChange": -25,
+      "blitzChange": -44,
+      "bulletChange": 433,
+      "rapidStartRating": 1006,
+      "blitzStartRating": 808,
+      "bulletStartRating": 788,
+      "rapidCurrentRating": 981,
+      "blitzCurrentRating": 764,
+      "bulletCurrentRating": 1221
+    },
+    {
       "username": "sn0ooginzz",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/145118001.7e844c15.200x200o.8df1995fcdcd.jpg",
       "profileUrl": "https://www.chess.com/member/Sn0oOgiNZz",
@@ -56,19 +71,19 @@
       "bulletCurrentRating": 1270
     },
     {
-      "username": "tremendouswaves",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/345577367.ab8cd86b.200x200o.7c150ee30059.jpg",
-      "profileUrl": "https://www.chess.com/member/tremendouswaves",
-      "totalChange": 303,
+      "username": "bardboss6829",
+      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
+      "profileUrl": "https://www.chess.com/member/BardBoss6829",
+      "totalChange": 297,
       "rapidChange": 0,
-      "blitzChange": 0,
-      "bulletChange": 303,
-      "rapidStartRating": 1856,
-      "blitzStartRating": 1551,
-      "bulletStartRating": 684,
-      "rapidCurrentRating": 1856,
-      "blitzCurrentRating": 1551,
-      "bulletCurrentRating": 987
+      "blitzChange": 183,
+      "bulletChange": 114,
+      "rapidStartRating": 1852,
+      "blitzStartRating": 1499,
+      "bulletStartRating": 1586,
+      "rapidCurrentRating": 1852,
+      "blitzCurrentRating": 1682,
+      "bulletCurrentRating": 1700
     },
     {
       "username": "rahul308g",
@@ -86,36 +101,6 @@
       "bulletCurrentRating": 1005
     },
     {
-      "username": "abhishek_anand_mister",
-      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
-      "profileUrl": "https://www.chess.com/member/Abhishek_Anand_Mister",
-      "totalChange": 281,
-      "rapidChange": -25,
-      "blitzChange": -44,
-      "bulletChange": 350,
-      "rapidStartRating": 1006,
-      "blitzStartRating": 808,
-      "bulletStartRating": 788,
-      "rapidCurrentRating": 981,
-      "blitzCurrentRating": 764,
-      "bulletCurrentRating": 1138
-    },
-    {
-      "username": "bardboss6829",
-      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
-      "profileUrl": "https://www.chess.com/member/BardBoss6829",
-      "totalChange": 280,
-      "rapidChange": 0,
-      "blitzChange": 166,
-      "bulletChange": 114,
-      "rapidStartRating": 1852,
-      "blitzStartRating": 1499,
-      "bulletStartRating": 1586,
-      "rapidCurrentRating": 1852,
-      "blitzCurrentRating": 1665,
-      "bulletCurrentRating": 1700
-    },
-    {
       "username": "nakakashock",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/383304683.44cf5874.200x200o.634d4a7fddb3.jpg",
       "profileUrl": "https://www.chess.com/member/NAKAKASHOCK",
@@ -129,6 +114,21 @@
       "rapidCurrentRating": null,
       "blitzCurrentRating": 2111,
       "bulletCurrentRating": 1708
+    },
+    {
+      "username": "joetyi",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/276644887.5b88dec8.200x200o.d274fe69eb0a.gif",
+      "profileUrl": "https://www.chess.com/member/JoeTYI",
+      "totalChange": 241,
+      "rapidChange": 0,
+      "blitzChange": 210,
+      "bulletChange": 31,
+      "rapidStartRating": 1933,
+      "blitzStartRating": 1597,
+      "bulletStartRating": 1630,
+      "rapidCurrentRating": 1933,
+      "blitzCurrentRating": 1807,
+      "bulletCurrentRating": 1661
     },
     {
       "username": "em-pasant",
