@@ -1,9 +1,9 @@
 {
   "version": 1,
   "club": "Blundering Buddies",
-  "eventsProcessed": 16,
-  "playersTracked": 687,
-  "totalPoints": 30113,
+  "eventsProcessed": 17,
+  "playersTracked": 747,
+  "totalPoints": 31576,
   "events": [
     {
       "arenaId": "31118732",
@@ -11,6 +11,13 @@
       "players": 127,
       "points": 1991,
       "officialClubScore": 1991
+    },
+    {
+      "arenaId": "31246238",
+      "file": "blundering-buddies-blitz-3-0-unrated-multiclub-31246238.csv",
+      "players": 103,
+      "points": 1463,
+      "officialClubScore": 1463
     },
     {
       "arenaId": "31181063",
@@ -122,12 +129,16 @@
     {
       "username": "Rooketamine",
       "club": "Blundering Buddies",
-      "points": 2759,
-      "mcasPlayed": 14,
+      "points": 2865,
+      "mcasPlayed": 15,
       "eventPoints": [
         {
           "arenaId": "31118732",
           "points": 125
+        },
+        {
+          "arenaId": "31246238",
+          "points": 106
         },
         {
           "arenaId": "31181063",
@@ -186,12 +197,16 @@
     {
       "username": "harsh_d7",
       "club": "Blundering Buddies",
-      "points": 2485,
-      "mcasPlayed": 11,
+      "points": 2499,
+      "mcasPlayed": 12,
       "eventPoints": [
         {
           "arenaId": "31118732",
           "points": 205
+        },
+        {
+          "arenaId": "31246238",
+          "points": 14
         },
         {
           "arenaId": "31357703",
@@ -275,12 +290,16 @@
     {
       "username": "devg1901",
       "club": "Blundering Buddies",
-      "points": 1406,
-      "mcasPlayed": 13,
+      "points": 1428,
+      "mcasPlayed": 14,
       "eventPoints": [
         {
           "arenaId": "31118732",
           "points": 53
+        },
+        {
+          "arenaId": "31246238",
+          "points": 22
         },
         {
           "arenaId": "31181063",
@@ -391,12 +410,16 @@
     {
       "username": "AJchessPal",
       "club": "Blundering Buddies",
-      "points": 627,
-      "mcasPlayed": 10,
+      "points": 645,
+      "mcasPlayed": 11,
       "eventPoints": [
         {
           "arenaId": "31118732",
           "points": 31
+        },
+        {
+          "arenaId": "31246238",
+          "points": 18
         },
         {
           "arenaId": "31181063",
@@ -439,12 +462,16 @@
     {
       "username": "JoaoFelipeSP",
       "club": "Blundering Buddies",
-      "points": 599,
-      "mcasPlayed": 6,
+      "points": 622,
+      "mcasPlayed": 7,
       "eventPoints": [
         {
           "arenaId": "31118732",
           "points": 67
+        },
+        {
+          "arenaId": "31246238",
+          "points": 23
         },
         {
           "arenaId": "31357703",
@@ -465,6 +492,66 @@
         {
           "arenaId": "31263965",
           "points": 48
+        }
+      ]
+    },
+    {
+      "username": "EzraBridger04",
+      "club": "Blundering Buddies",
+      "points": 561,
+      "mcasPlayed": 5,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 87
+        },
+        {
+          "arenaId": "31357703",
+          "points": 118
+        },
+        {
+          "arenaId": "31071472",
+          "points": 153
+        },
+        {
+          "arenaId": "31155328",
+          "points": 72
+        },
+        {
+          "arenaId": "31319705",
+          "points": 131
+        }
+      ]
+    },
+    {
+      "username": "rishisetia",
+      "club": "Blundering Buddies",
+      "points": 558,
+      "mcasPlayed": 6,
+      "eventPoints": [
+        {
+          "arenaId": "31118732",
+          "points": 68
+        },
+        {
+          "arenaId": "31246238",
+          "points": 70
+        },
+        {
+          "arenaId": "31357703",
+          "points": 4
+        },
+        {
+          "arenaId": "31071472",
+          "points": 117
+        },
+        {
+          "arenaId": "31155328",
+          "points": 250
+        },
+        {
+          "arenaId": "31319705",
+          "points": 49
         }
       ]
     },
@@ -501,58 +588,6 @@
         {
           "arenaId": "31319705",
           "points": 502
-        }
-      ]
-    },
-    {
-      "username": "rishisetia",
-      "club": "Blundering Buddies",
-      "points": 488,
-      "mcasPlayed": 5,
-      "eventPoints": [
-        {
-          "arenaId": "31118732",
-          "points": 68
-        },
-        {
-          "arenaId": "31357703",
-          "points": 4
-        },
-        {
-          "arenaId": "31071472",
-          "points": 117
-        },
-        {
-          "arenaId": "31155328",
-          "points": 250
-        },
-        {
-          "arenaId": "31319705",
-          "points": 49
-        }
-      ]
-    },
-    {
-      "username": "EzraBridger04",
-      "club": "Blundering Buddies",
-      "points": 474,
-      "mcasPlayed": 4,
-      "eventPoints": [
-        {
-          "arenaId": "31357703",
-          "points": 118
-        },
-        {
-          "arenaId": "31071472",
-          "points": 153
-        },
-        {
-          "arenaId": "31155328",
-          "points": 72
-        },
-        {
-          "arenaId": "31319705",
-          "points": 131
         }
       ]
     },
@@ -611,12 +646,16 @@
     {
       "username": "MaguireistheGOAT1",
       "club": "Blundering Buddies",
-      "points": 369,
-      "mcasPlayed": 6,
+      "points": 385,
+      "mcasPlayed": 7,
       "eventPoints": [
         {
           "arenaId": "31118732",
           "points": 54
+        },
+        {
+          "arenaId": "31246238",
+          "points": 16
         },
         {
           "arenaId": "31357703",
@@ -637,6 +676,26 @@
         {
           "arenaId": "31105362",
           "points": 13
+        }
+      ]
+    },
+    {
+      "username": "SMWasi",
+      "club": "Blundering Buddies",
+      "points": 335,
+      "mcasPlayed": 3,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 144
+        },
+        {
+          "arenaId": "31357703",
+          "points": 108
+        },
+        {
+          "arenaId": "31105362",
+          "points": 83
         }
       ]
     },
@@ -687,12 +746,16 @@
     {
       "username": "Reti2Rumbl3",
       "club": "Blundering Buddies",
-      "points": 291,
-      "mcasPlayed": 10,
+      "points": 315,
+      "mcasPlayed": 11,
       "eventPoints": [
         {
           "arenaId": "31118732",
           "points": 12
+        },
+        {
+          "arenaId": "31246238",
+          "points": 24
         },
         {
           "arenaId": "31181063",
@@ -729,6 +792,30 @@
         {
           "arenaId": "31105362",
           "points": 11
+        }
+      ]
+    },
+    {
+      "username": "Finance_Dragon",
+      "club": "Blundering Buddies",
+      "points": 302,
+      "mcasPlayed": 4,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 71
+        },
+        {
+          "arenaId": "31181063",
+          "points": 35
+        },
+        {
+          "arenaId": "31357703",
+          "points": 95
+        },
+        {
+          "arenaId": "31319705",
+          "points": 101
         }
       ]
     },
@@ -793,26 +880,6 @@
         {
           "arenaId": "31319705",
           "points": 260
-        }
-      ]
-    },
-    {
-      "username": "Finance_Dragon",
-      "club": "Blundering Buddies",
-      "points": 231,
-      "mcasPlayed": 3,
-      "eventPoints": [
-        {
-          "arenaId": "31181063",
-          "points": 35
-        },
-        {
-          "arenaId": "31357703",
-          "points": 95
-        },
-        {
-          "arenaId": "31319705",
-          "points": 101
         }
       ]
     },
@@ -945,22 +1012,6 @@
       ]
     },
     {
-      "username": "SMWasi",
-      "club": "Blundering Buddies",
-      "points": 191,
-      "mcasPlayed": 2,
-      "eventPoints": [
-        {
-          "arenaId": "31357703",
-          "points": 108
-        },
-        {
-          "arenaId": "31105362",
-          "points": 83
-        }
-      ]
-    },
-    {
       "username": "chrissy2001",
       "club": "Blundering Buddies",
       "points": 179,
@@ -1009,6 +1060,50 @@
         {
           "arenaId": "31155328",
           "points": 121
+        }
+      ]
+    },
+    {
+      "username": "jsilvestri",
+      "club": "Blundering Buddies",
+      "points": 175,
+      "mcasPlayed": 9,
+      "eventPoints": [
+        {
+          "arenaId": "31118732",
+          "points": 35
+        },
+        {
+          "arenaId": "31246238",
+          "points": 16
+        },
+        {
+          "arenaId": "31181063",
+          "points": 13
+        },
+        {
+          "arenaId": "31357703",
+          "points": 5
+        },
+        {
+          "arenaId": "31071472",
+          "points": 4
+        },
+        {
+          "arenaId": "31155328",
+          "points": 21
+        },
+        {
+          "arenaId": "31319705",
+          "points": 9
+        },
+        {
+          "arenaId": "31097859",
+          "points": 16
+        },
+        {
+          "arenaId": "4706553",
+          "points": 56
         }
       ]
     },
@@ -1083,56 +1178,20 @@
     {
       "username": "Timetotellit",
       "club": "Blundering Buddies",
-      "points": 160,
-      "mcasPlayed": 2,
+      "points": 162,
+      "mcasPlayed": 3,
       "eventPoints": [
         {
           "arenaId": "31118732",
           "points": 0
         },
         {
+          "arenaId": "31246238",
+          "points": 2
+        },
+        {
           "arenaId": "31357703",
           "points": 160
-        }
-      ]
-    },
-    {
-      "username": "jsilvestri",
-      "club": "Blundering Buddies",
-      "points": 159,
-      "mcasPlayed": 8,
-      "eventPoints": [
-        {
-          "arenaId": "31118732",
-          "points": 35
-        },
-        {
-          "arenaId": "31181063",
-          "points": 13
-        },
-        {
-          "arenaId": "31357703",
-          "points": 5
-        },
-        {
-          "arenaId": "31071472",
-          "points": 4
-        },
-        {
-          "arenaId": "31155328",
-          "points": 21
-        },
-        {
-          "arenaId": "31319705",
-          "points": 9
-        },
-        {
-          "arenaId": "31097859",
-          "points": 16
-        },
-        {
-          "arenaId": "4706553",
-          "points": 56
         }
       ]
     },
@@ -1157,6 +1216,26 @@
         {
           "arenaId": "4706553",
           "points": 11
+        }
+      ]
+    },
+    {
+      "username": "altneeder",
+      "club": "Blundering Buddies",
+      "points": 153,
+      "mcasPlayed": 3,
+      "eventPoints": [
+        {
+          "arenaId": "31118732",
+          "points": 49
+        },
+        {
+          "arenaId": "31246238",
+          "points": 9
+        },
+        {
+          "arenaId": "31155328",
+          "points": 95
         }
       ]
     },
@@ -1194,22 +1273,6 @@
         {
           "arenaId": "4706553",
           "points": 87
-        }
-      ]
-    },
-    {
-      "username": "altneeder",
-      "club": "Blundering Buddies",
-      "points": 144,
-      "mcasPlayed": 2,
-      "eventPoints": [
-        {
-          "arenaId": "31118732",
-          "points": 49
-        },
-        {
-          "arenaId": "31155328",
-          "points": 95
         }
       ]
     },
@@ -1338,6 +1401,22 @@
         {
           "arenaId": "31097859",
           "points": 121
+        }
+      ]
+    },
+    {
+      "username": "viorelizvoru",
+      "club": "Blundering Buddies",
+      "points": 117,
+      "mcasPlayed": 2,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 33
+        },
+        {
+          "arenaId": "31357703",
+          "points": 84
         }
       ]
     },
@@ -1527,6 +1606,30 @@
       ]
     },
     {
+      "username": "Shiladitya2309",
+      "club": "Blundering Buddies",
+      "points": 91,
+      "mcasPlayed": 4,
+      "eventPoints": [
+        {
+          "arenaId": "31118732",
+          "points": 23
+        },
+        {
+          "arenaId": "31246238",
+          "points": 25
+        },
+        {
+          "arenaId": "31155328",
+          "points": 30
+        },
+        {
+          "arenaId": "31105362",
+          "points": 13
+        }
+      ]
+    },
+    {
       "username": "SMB1618R",
       "club": "Blundering Buddies",
       "points": 91,
@@ -1663,14 +1766,58 @@
       ]
     },
     {
-      "username": "viorelizvoru",
+      "username": "Pi_31415926535897932",
       "club": "Blundering Buddies",
       "points": 84,
-      "mcasPlayed": 1,
+      "mcasPlayed": 6,
       "eventPoints": [
         {
+          "arenaId": "31246238",
+          "points": 27
+        },
+        {
+          "arenaId": "31181063",
+          "points": 24
+        },
+        {
           "arenaId": "31357703",
-          "points": 84
+          "points": 20
+        },
+        {
+          "arenaId": "31071472",
+          "points": 9
+        },
+        {
+          "arenaId": "31155328",
+          "points": 0
+        },
+        {
+          "arenaId": "31319705",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "username": "TheBlundererGame",
+      "club": "Blundering Buddies",
+      "points": 84,
+      "mcasPlayed": 4,
+      "eventPoints": [
+        {
+          "arenaId": "31118732",
+          "points": 4
+        },
+        {
+          "arenaId": "31246238",
+          "points": 51
+        },
+        {
+          "arenaId": "31155328",
+          "points": 27
+        },
+        {
+          "arenaId": "31105362",
+          "points": 2
         }
       ]
     },
@@ -1739,6 +1886,38 @@
       ]
     },
     {
+      "username": "Ibraahem221",
+      "club": "Blundering Buddies",
+      "points": 79,
+      "mcasPlayed": 2,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 4
+        },
+        {
+          "arenaId": "31319705",
+          "points": 75
+        }
+      ]
+    },
+    {
+      "username": "phenom1495",
+      "club": "Blundering Buddies",
+      "points": 78,
+      "mcasPlayed": 2,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 9
+        },
+        {
+          "arenaId": "31071472",
+          "points": 69
+        }
+      ]
+    },
+    {
       "username": "Gurasshopa",
       "club": "Blundering Buddies",
       "points": 76,
@@ -1747,18 +1926,6 @@
         {
           "arenaId": "31047155",
           "points": 76
-        }
-      ]
-    },
-    {
-      "username": "Ibraahem221",
-      "club": "Blundering Buddies",
-      "points": 75,
-      "mcasPlayed": 1,
-      "eventPoints": [
-        {
-          "arenaId": "31319705",
-          "points": 75
         }
       ]
     },
@@ -1835,14 +2002,38 @@
       ]
     },
     {
-      "username": "phenom1495",
+      "username": "yagz0r76",
       "club": "Blundering Buddies",
-      "points": 69,
+      "points": 70,
       "mcasPlayed": 1,
       "eventPoints": [
         {
-          "arenaId": "31071472",
-          "points": 69
+          "arenaId": "31246238",
+          "points": 70
+        }
+      ]
+    },
+    {
+      "username": "KristianMamatan",
+      "club": "Blundering Buddies",
+      "points": 68,
+      "mcasPlayed": 4,
+      "eventPoints": [
+        {
+          "arenaId": "31118732",
+          "points": 4
+        },
+        {
+          "arenaId": "31246238",
+          "points": 12
+        },
+        {
+          "arenaId": "31357703",
+          "points": 2
+        },
+        {
+          "arenaId": "31319705",
+          "points": 50
         }
       ]
     },
@@ -1899,26 +2090,6 @@
       ]
     },
     {
-      "username": "Shiladitya2309",
-      "club": "Blundering Buddies",
-      "points": 66,
-      "mcasPlayed": 3,
-      "eventPoints": [
-        {
-          "arenaId": "31118732",
-          "points": 23
-        },
-        {
-          "arenaId": "31155328",
-          "points": 30
-        },
-        {
-          "arenaId": "31105362",
-          "points": 13
-        }
-      ]
-    },
-    {
       "username": "robdprof",
       "club": "Blundering Buddies",
       "points": 65,
@@ -1967,6 +2138,22 @@
         {
           "arenaId": "31097859",
           "points": 64
+        }
+      ]
+    },
+    {
+      "username": "LORD0956",
+      "club": "Blundering Buddies",
+      "points": 63,
+      "mcasPlayed": 2,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 30
+        },
+        {
+          "arenaId": "31155328",
+          "points": 33
         }
       ]
     },
@@ -2043,6 +2230,22 @@
       ]
     },
     {
+      "username": "mcCoach06",
+      "club": "Blundering Buddies",
+      "points": 61,
+      "mcasPlayed": 2,
+      "eventPoints": [
+        {
+          "arenaId": "31118732",
+          "points": 17
+        },
+        {
+          "arenaId": "31246238",
+          "points": 44
+        }
+      ]
+    },
+    {
       "username": "pallav2310",
       "club": "Blundering Buddies",
       "points": 61,
@@ -2091,50 +2294,26 @@
       ]
     },
     {
-      "username": "Pi_31415926535897932",
+      "username": "Samandarn",
       "club": "Blundering Buddies",
-      "points": 57,
-      "mcasPlayed": 5,
+      "points": 59,
+      "mcasPlayed": 4,
       "eventPoints": [
         {
-          "arenaId": "31181063",
-          "points": 24
+          "arenaId": "31246238",
+          "points": 10
         },
         {
           "arenaId": "31357703",
-          "points": 20
-        },
-        {
-          "arenaId": "31071472",
-          "points": 9
-        },
-        {
-          "arenaId": "31155328",
-          "points": 0
+          "points": 36
         },
         {
           "arenaId": "31319705",
-          "points": 4
-        }
-      ]
-    },
-    {
-      "username": "KristianMamatan",
-      "club": "Blundering Buddies",
-      "points": 56,
-      "mcasPlayed": 3,
-      "eventPoints": [
-        {
-          "arenaId": "31118732",
-          "points": 4
+          "points": 5
         },
         {
-          "arenaId": "31357703",
-          "points": 2
-        },
-        {
-          "arenaId": "31319705",
-          "points": 50
+          "arenaId": "31263965",
+          "points": 8
         }
       ]
     },
@@ -2319,26 +2498,6 @@
       ]
     },
     {
-      "username": "Samandarn",
-      "club": "Blundering Buddies",
-      "points": 49,
-      "mcasPlayed": 3,
-      "eventPoints": [
-        {
-          "arenaId": "31357703",
-          "points": 36
-        },
-        {
-          "arenaId": "31319705",
-          "points": 5
-        },
-        {
-          "arenaId": "31263965",
-          "points": 8
-        }
-      ]
-    },
-    {
       "username": "Michael_jackstone67",
       "club": "Blundering Buddies",
       "points": 48,
@@ -2395,6 +2554,18 @@
         {
           "arenaId": "31357703",
           "points": 46
+        }
+      ]
+    },
+    {
+      "username": "IM_Victorious",
+      "club": "Blundering Buddies",
+      "points": 44,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 44
         }
       ]
     },
@@ -2495,6 +2666,26 @@
       ]
     },
     {
+      "username": "Utsav_Ranjan_hello",
+      "club": "Blundering Buddies",
+      "points": 40,
+      "mcasPlayed": 3,
+      "eventPoints": [
+        {
+          "arenaId": "31118732",
+          "points": 5
+        },
+        {
+          "arenaId": "31246238",
+          "points": 27
+        },
+        {
+          "arenaId": "31155328",
+          "points": 8
+        }
+      ]
+    },
+    {
       "username": "Hanrui-67",
       "club": "Blundering Buddies",
       "points": 39,
@@ -2575,6 +2766,42 @@
       ]
     },
     {
+      "username": "yati-Kautilya",
+      "club": "Blundering Buddies",
+      "points": 38,
+      "mcasPlayed": 7,
+      "eventPoints": [
+        {
+          "arenaId": "31118732",
+          "points": 0
+        },
+        {
+          "arenaId": "31246238",
+          "points": 2
+        },
+        {
+          "arenaId": "31357703",
+          "points": 3
+        },
+        {
+          "arenaId": "31071472",
+          "points": 19
+        },
+        {
+          "arenaId": "31155328",
+          "points": 0
+        },
+        {
+          "arenaId": "31319705",
+          "points": 10
+        },
+        {
+          "arenaId": "31105362",
+          "points": 4
+        }
+      ]
+    },
+    {
       "username": "Vishvajeet2005",
       "club": "Blundering Buddies",
       "points": 37,
@@ -2599,6 +2826,18 @@
       ]
     },
     {
+      "username": "AymanRen7",
+      "club": "Blundering Buddies",
+      "points": 36,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 36
+        }
+      ]
+    },
+    {
       "username": "ShreyBhatia",
       "club": "Blundering Buddies",
       "points": 36,
@@ -2607,38 +2846,6 @@
         {
           "arenaId": "31071472",
           "points": 36
-        }
-      ]
-    },
-    {
-      "username": "yati-Kautilya",
-      "club": "Blundering Buddies",
-      "points": 36,
-      "mcasPlayed": 6,
-      "eventPoints": [
-        {
-          "arenaId": "31118732",
-          "points": 0
-        },
-        {
-          "arenaId": "31357703",
-          "points": 3
-        },
-        {
-          "arenaId": "31071472",
-          "points": 19
-        },
-        {
-          "arenaId": "31155328",
-          "points": 0
-        },
-        {
-          "arenaId": "31319705",
-          "points": 10
-        },
-        {
-          "arenaId": "31105362",
-          "points": 4
         }
       ]
     },
@@ -2667,6 +2874,18 @@
         {
           "arenaId": "31105362",
           "points": 29
+        }
+      ]
+    },
+    {
+      "username": "Dexnielbague",
+      "club": "Blundering Buddies",
+      "points": 34,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 34
         }
       ]
     },
@@ -2723,18 +2942,6 @@
       ]
     },
     {
-      "username": "LORD0956",
-      "club": "Blundering Buddies",
-      "points": 33,
-      "mcasPlayed": 1,
-      "eventPoints": [
-        {
-          "arenaId": "31155328",
-          "points": 33
-        }
-      ]
-    },
-    {
       "username": "maxweiWI",
       "club": "Blundering Buddies",
       "points": 33,
@@ -2775,26 +2982,6 @@
       ]
     },
     {
-      "username": "TheBlundererGame",
-      "club": "Blundering Buddies",
-      "points": 33,
-      "mcasPlayed": 3,
-      "eventPoints": [
-        {
-          "arenaId": "31118732",
-          "points": 4
-        },
-        {
-          "arenaId": "31155328",
-          "points": 27
-        },
-        {
-          "arenaId": "31105362",
-          "points": 2
-        }
-      ]
-    },
-    {
       "username": "1yummy_chess",
       "club": "Blundering Buddies",
       "points": 32,
@@ -2811,11 +2998,43 @@
       ]
     },
     {
+      "username": "AakashKajal18",
+      "club": "Blundering Buddies",
+      "points": 32,
+      "mcasPlayed": 5,
+      "eventPoints": [
+        {
+          "arenaId": "31118732",
+          "points": 0
+        },
+        {
+          "arenaId": "31246238",
+          "points": 17
+        },
+        {
+          "arenaId": "31357703",
+          "points": 2
+        },
+        {
+          "arenaId": "31071472",
+          "points": 13
+        },
+        {
+          "arenaId": "4706553",
+          "points": 0
+        }
+      ]
+    },
+    {
       "username": "Cristianlrojas",
       "club": "Blundering Buddies",
       "points": 32,
-      "mcasPlayed": 1,
+      "mcasPlayed": 2,
       "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 0
+        },
         {
           "arenaId": "31071472",
           "points": 32
@@ -2835,6 +3054,22 @@
         {
           "arenaId": "31357703",
           "points": 13
+        }
+      ]
+    },
+    {
+      "username": "edmar10",
+      "club": "Blundering Buddies",
+      "points": 32,
+      "mcasPlayed": 2,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 18
+        },
+        {
+          "arenaId": "31357703",
+          "points": 14
         }
       ]
     },
@@ -2911,6 +3146,18 @@
       ]
     },
     {
+      "username": "dusselduck1934",
+      "club": "Blundering Buddies",
+      "points": 31,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 31
+        }
+      ]
+    },
+    {
       "username": "PawnPhantom67",
       "club": "Blundering Buddies",
       "points": 31,
@@ -2919,6 +3166,22 @@
         {
           "arenaId": "31319705",
           "points": 31
+        }
+      ]
+    },
+    {
+      "username": "TheChessChampion5000",
+      "club": "Blundering Buddies",
+      "points": 31,
+      "mcasPlayed": 2,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 2
+        },
+        {
+          "arenaId": "31181063",
+          "points": 29
         }
       ]
     },
@@ -2947,6 +3210,26 @@
         {
           "arenaId": "4631081",
           "points": 25
+        }
+      ]
+    },
+    {
+      "username": "gabriel_55",
+      "club": "Blundering Buddies",
+      "points": 30,
+      "mcasPlayed": 3,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 11
+        },
+        {
+          "arenaId": "31357703",
+          "points": 2
+        },
+        {
+          "arenaId": "31155328",
+          "points": 17
         }
       ]
     },
@@ -2999,13 +3282,13 @@
       ]
     },
     {
-      "username": "TheChessChampion5000",
+      "username": "Edy_01",
       "club": "Blundering Buddies",
       "points": 29,
       "mcasPlayed": 1,
       "eventPoints": [
         {
-          "arenaId": "31181063",
+          "arenaId": "31246238",
           "points": 29
         }
       ]
@@ -3111,6 +3394,18 @@
       ]
     },
     {
+      "username": "K1NG_SLAYER7",
+      "club": "Blundering Buddies",
+      "points": 26,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 26
+        }
+      ]
+    },
+    {
       "username": "Lining123",
       "club": "Blundering Buddies",
       "points": 26,
@@ -3119,6 +3414,26 @@
         {
           "arenaId": "31319705",
           "points": 26
+        }
+      ]
+    },
+    {
+      "username": "Parvesh-SenthilKumar",
+      "club": "Blundering Buddies",
+      "points": 26,
+      "mcasPlayed": 3,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 14
+        },
+        {
+          "arenaId": "31155328",
+          "points": 10
+        },
+        {
+          "arenaId": "31263965",
+          "points": 2
         }
       ]
     },
@@ -3415,6 +3730,18 @@
       ]
     },
     {
+      "username": "roberthjgf",
+      "club": "Blundering Buddies",
+      "points": 21,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 21
+        }
+      ]
+    },
+    {
       "username": "rwik103",
       "club": "Blundering Buddies",
       "points": 21,
@@ -3487,22 +3814,6 @@
         {
           "arenaId": "31155328",
           "points": 19
-        }
-      ]
-    },
-    {
-      "username": "gabriel_55",
-      "club": "Blundering Buddies",
-      "points": 19,
-      "mcasPlayed": 2,
-      "eventPoints": [
-        {
-          "arenaId": "31357703",
-          "points": 2
-        },
-        {
-          "arenaId": "31155328",
-          "points": 17
         }
       ]
     },
@@ -3647,18 +3958,6 @@
       ]
     },
     {
-      "username": "mcCoach06",
-      "club": "Blundering Buddies",
-      "points": 17,
-      "mcasPlayed": 1,
-      "eventPoints": [
-        {
-          "arenaId": "31118732",
-          "points": 17
-        }
-      ]
-    },
-    {
       "username": "Michael57033",
       "club": "Blundering Buddies",
       "points": 17,
@@ -3679,6 +3978,26 @@
         {
           "arenaId": "31263965",
           "points": 17
+        }
+      ]
+    },
+    {
+      "username": "SaladTheFloof",
+      "club": "Blundering Buddies",
+      "points": 17,
+      "mcasPlayed": 3,
+      "eventPoints": [
+        {
+          "arenaId": "31118732",
+          "points": 2
+        },
+        {
+          "arenaId": "31246238",
+          "points": 3
+        },
+        {
+          "arenaId": "31071472",
+          "points": 12
         }
       ]
     },
@@ -3795,26 +4114,22 @@
       ]
     },
     {
-      "username": "AakashKajal18",
+      "username": "Zakaria-1-Qureshi",
       "club": "Blundering Buddies",
-      "points": 15,
-      "mcasPlayed": 4,
+      "points": 16,
+      "mcasPlayed": 3,
       "eventPoints": [
         {
           "arenaId": "31118732",
-          "points": 0
-        },
-        {
-          "arenaId": "31357703",
           "points": 2
         },
         {
-          "arenaId": "31071472",
-          "points": 13
+          "arenaId": "31246238",
+          "points": 2
         },
         {
-          "arenaId": "4706553",
-          "points": 0
+          "arenaId": "31105362",
+          "points": 12
         }
       ]
     },
@@ -3947,18 +4262,6 @@
       ]
     },
     {
-      "username": "edmar10",
-      "club": "Blundering Buddies",
-      "points": 14,
-      "mcasPlayed": 1,
-      "eventPoints": [
-        {
-          "arenaId": "31357703",
-          "points": 14
-        }
-      ]
-    },
-    {
       "username": "Mihirrm",
       "club": "Blundering Buddies",
       "points": 14,
@@ -3967,22 +4270,6 @@
         {
           "arenaId": "31155328",
           "points": 14
-        }
-      ]
-    },
-    {
-      "username": "SaladTheFloof",
-      "club": "Blundering Buddies",
-      "points": 14,
-      "mcasPlayed": 2,
-      "eventPoints": [
-        {
-          "arenaId": "31118732",
-          "points": 2
-        },
-        {
-          "arenaId": "31071472",
-          "points": 12
         }
       ]
     },
@@ -3999,18 +4286,14 @@
       ]
     },
     {
-      "username": "Zakaria-1-Qureshi",
+      "username": "Zerowafala",
       "club": "Blundering Buddies",
       "points": 14,
-      "mcasPlayed": 2,
+      "mcasPlayed": 1,
       "eventPoints": [
         {
-          "arenaId": "31118732",
-          "points": 2
-        },
-        {
-          "arenaId": "31105362",
-          "points": 12
+          "arenaId": "31246238",
+          "points": 14
         }
       ]
     },
@@ -4170,8 +4453,12 @@
       "username": "sonti9",
       "club": "Blundering Buddies",
       "points": 13,
-      "mcasPlayed": 2,
+      "mcasPlayed": 3,
       "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 0
+        },
         {
           "arenaId": "31319705",
           "points": 0
@@ -4195,22 +4482,6 @@
       ]
     },
     {
-      "username": "Utsav_Ranjan_hello",
-      "club": "Blundering Buddies",
-      "points": 13,
-      "mcasPlayed": 2,
-      "eventPoints": [
-        {
-          "arenaId": "31118732",
-          "points": 5
-        },
-        {
-          "arenaId": "31155328",
-          "points": 8
-        }
-      ]
-    },
-    {
       "username": "AnshumanFR",
       "club": "Blundering Buddies",
       "points": 12,
@@ -4218,6 +4489,18 @@
       "eventPoints": [
         {
           "arenaId": "31118732",
+          "points": 12
+        }
+      ]
+    },
+    {
+      "username": "B_DHANANJAY_DJ",
+      "club": "Blundering Buddies",
+      "points": 12,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 12
         }
       ]
@@ -4251,6 +4534,42 @@
       ]
     },
     {
+      "username": "Johan355",
+      "club": "Blundering Buddies",
+      "points": 12,
+      "mcasPlayed": 7,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 4
+        },
+        {
+          "arenaId": "31181063",
+          "points": 6
+        },
+        {
+          "arenaId": "31357703",
+          "points": 0
+        },
+        {
+          "arenaId": "31155328",
+          "points": 0
+        },
+        {
+          "arenaId": "31097859",
+          "points": 0
+        },
+        {
+          "arenaId": "31047155",
+          "points": 2
+        },
+        {
+          "arenaId": "31105362",
+          "points": 0
+        }
+      ]
+    },
+    {
       "username": "MarcellaDemelza",
       "club": "Blundering Buddies",
       "points": 12,
@@ -4263,22 +4582,6 @@
         {
           "arenaId": "31097859",
           "points": 10
-        }
-      ]
-    },
-    {
-      "username": "Parvesh-SenthilKumar",
-      "club": "Blundering Buddies",
-      "points": 12,
-      "mcasPlayed": 2,
-      "eventPoints": [
-        {
-          "arenaId": "31155328",
-          "points": 10
-        },
-        {
-          "arenaId": "31263965",
-          "points": 2
         }
       ]
     },
@@ -4331,6 +4634,22 @@
         {
           "arenaId": "31319705",
           "points": 11
+        }
+      ]
+    },
+    {
+      "username": "1per4move",
+      "club": "Blundering Buddies",
+      "points": 11,
+      "mcasPlayed": 2,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 4
+        },
+        {
+          "arenaId": "31155328",
+          "points": 7
         }
       ]
     },
@@ -4583,6 +4902,18 @@
       ]
     },
     {
+      "username": "Vivaaannnnnn",
+      "club": "Blundering Buddies",
+      "points": 11,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 11
+        }
+      ]
+    },
+    {
       "username": "xkkjjm",
       "club": "Blundering Buddies",
       "points": 11,
@@ -4646,6 +4977,18 @@
       "eventPoints": [
         {
           "arenaId": "31181063",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "username": "Hey_Jony",
+      "club": "Blundering Buddies",
+      "points": 10,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 10
         }
       ]
@@ -4795,6 +5138,18 @@
       ]
     },
     {
+      "username": "entamack",
+      "club": "Blundering Buddies",
+      "points": 9,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 9
+        }
+      ]
+    },
+    {
       "username": "Hadjira_1",
       "club": "Blundering Buddies",
       "points": 9,
@@ -4875,6 +5230,18 @@
       ]
     },
     {
+      "username": "Mohamedaliameen",
+      "club": "Blundering Buddies",
+      "points": 9,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 9
+        }
+      ]
+    },
+    {
       "username": "Neha1982",
       "club": "Blundering Buddies",
       "points": 9,
@@ -4915,6 +5282,18 @@
       ]
     },
     {
+      "username": "Plauns",
+      "club": "Blundering Buddies",
+      "points": 9,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 9
+        }
+      ]
+    },
+    {
       "username": "PotatoChipChessYum",
       "club": "Blundering Buddies",
       "points": 9,
@@ -4950,6 +5329,18 @@
       "eventPoints": [
         {
           "arenaId": "31181063",
+          "points": 9
+        }
+      ]
+    },
+    {
+      "username": "qeojw",
+      "club": "Blundering Buddies",
+      "points": 9,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 9
         }
       ]
@@ -5075,50 +5466,6 @@
       ]
     },
     {
-      "username": "Johan355",
-      "club": "Blundering Buddies",
-      "points": 8,
-      "mcasPlayed": 6,
-      "eventPoints": [
-        {
-          "arenaId": "31181063",
-          "points": 6
-        },
-        {
-          "arenaId": "31357703",
-          "points": 0
-        },
-        {
-          "arenaId": "31155328",
-          "points": 0
-        },
-        {
-          "arenaId": "31097859",
-          "points": 0
-        },
-        {
-          "arenaId": "31047155",
-          "points": 2
-        },
-        {
-          "arenaId": "31105362",
-          "points": 0
-        }
-      ]
-    },
-    {
-      "username": "1per4move",
-      "club": "Blundering Buddies",
-      "points": 7,
-      "mcasPlayed": 1,
-      "eventPoints": [
-        {
-          "arenaId": "31155328",
-          "points": 7
-        }
-      ]
-    },
-    {
       "username": "abhishek_1906",
       "club": "Blundering Buddies",
       "points": 7,
@@ -5143,6 +5490,22 @@
         {
           "arenaId": "31155328",
           "points": 2
+        }
+      ]
+    },
+    {
+      "username": "Blitzyra",
+      "club": "Blundering Buddies",
+      "points": 7,
+      "mcasPlayed": 2,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 2
+        },
+        {
+          "arenaId": "31155328",
+          "points": 5
         }
       ]
     },
@@ -5287,6 +5650,34 @@
       ]
     },
     {
+      "username": "mohammadjavad144",
+      "club": "Blundering Buddies",
+      "points": 7,
+      "mcasPlayed": 2,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 7
+        },
+        {
+          "arenaId": "31071472",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "username": "Ranfloman",
+      "club": "Blundering Buddies",
+      "points": 7,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 7
+        }
+      ]
+    },
+    {
       "username": "SanjayBala107",
       "club": "Blundering Buddies",
       "points": 7,
@@ -5427,6 +5818,18 @@
       ]
     },
     {
+      "username": "jahbilly",
+      "club": "Blundering Buddies",
+      "points": 6,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 6
+        }
+      ]
+    },
+    {
       "username": "kinshuk_1345",
       "club": "Blundering Buddies",
       "points": 6,
@@ -5467,6 +5870,30 @@
         {
           "arenaId": "31357703",
           "points": 6
+        }
+      ]
+    },
+    {
+      "username": "TheEssences",
+      "club": "Blundering Buddies",
+      "points": 6,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 6
+        }
+      ]
+    },
+    {
+      "username": "Abdel_Rahman_Majed",
+      "club": "Blundering Buddies",
+      "points": 5,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 5
         }
       ]
     },
@@ -5563,18 +5990,6 @@
       ]
     },
     {
-      "username": "Blitzyra",
-      "club": "Blundering Buddies",
-      "points": 5,
-      "mcasPlayed": 1,
-      "eventPoints": [
-        {
-          "arenaId": "31155328",
-          "points": 5
-        }
-      ]
-    },
-    {
       "username": "blue_army",
       "club": "Blundering Buddies",
       "points": 5,
@@ -5586,6 +6001,18 @@
         },
         {
           "arenaId": "31263965",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "username": "Dergruber",
+      "club": "Blundering Buddies",
+      "points": 5,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 5
         }
       ]
@@ -5683,6 +6110,18 @@
       ]
     },
     {
+      "username": "Jatiakbar",
+      "club": "Blundering Buddies",
+      "points": 5,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 5
+        }
+      ]
+    },
+    {
       "username": "Jedichess10",
       "club": "Blundering Buddies",
       "points": 5,
@@ -5767,6 +6206,18 @@
       ]
     },
     {
+      "username": "Odiljon-Sharipov",
+      "club": "Blundering Buddies",
+      "points": 5,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 5
+        }
+      ]
+    },
+    {
       "username": "Oleksii_Ki",
       "club": "Blundering Buddies",
       "points": 5,
@@ -5827,6 +6278,18 @@
       ]
     },
     {
+      "username": "Ububy-fr",
+      "club": "Blundering Buddies",
+      "points": 5,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 5
+        }
+      ]
+    },
+    {
       "username": "Udityaaaa",
       "club": "Blundering Buddies",
       "points": 5,
@@ -5834,6 +6297,18 @@
       "eventPoints": [
         {
           "arenaId": "31118732",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "username": "utkarsh_hello",
+      "club": "Blundering Buddies",
+      "points": 5,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 5
         }
       ]
@@ -5859,6 +6334,38 @@
         {
           "arenaId": "31319705",
           "points": 4
+        }
+      ]
+    },
+    {
+      "username": "Anubhav0960",
+      "club": "Blundering Buddies",
+      "points": 4,
+      "mcasPlayed": 2,
+      "eventPoints": [
+        {
+          "arenaId": "31118732",
+          "points": 2
+        },
+        {
+          "arenaId": "31246238",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "athan_klb",
+      "club": "Blundering Buddies",
+      "points": 4,
+      "mcasPlayed": 2,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 2
+        },
+        {
+          "arenaId": "31071472",
+          "points": 2
         }
       ]
     },
@@ -5923,6 +6430,30 @@
         {
           "arenaId": "31097859",
           "points": 2
+        }
+      ]
+    },
+    {
+      "username": "hasMnaz",
+      "club": "Blundering Buddies",
+      "points": 4,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "username": "HikariDavi",
+      "club": "Blundering Buddies",
+      "points": 4,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 4
         }
       ]
     },
@@ -6019,6 +6550,18 @@
       ]
     },
     {
+      "username": "Ph1l1pp_chess",
+      "club": "Blundering Buddies",
+      "points": 4,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 4
+        }
+      ]
+    },
+    {
       "username": "Prime_Real_Madrid",
       "club": "Blundering Buddies",
       "points": 4,
@@ -6042,6 +6585,18 @@
       "eventPoints": [
         {
           "arenaId": "31118732",
+          "points": 4
+        }
+      ]
+    },
+    {
+      "username": "santoshBD67",
+      "club": "Blundering Buddies",
+      "points": 4,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 4
         }
       ]
@@ -6207,6 +6762,22 @@
       ]
     },
     {
+      "username": "Terms-of-service67",
+      "club": "Blundering Buddies",
+      "points": 3,
+      "mcasPlayed": 2,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 2
+        },
+        {
+          "arenaId": "31319705",
+          "points": 1
+        }
+      ]
+    },
+    {
       "username": "Tyty_59",
       "club": "Blundering Buddies",
       "points": 3,
@@ -6219,6 +6790,18 @@
         {
           "arenaId": "31105362",
           "points": 1
+        }
+      ]
+    },
+    {
+      "username": "0vortexx",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 2
         }
       ]
     },
@@ -6319,18 +6902,6 @@
       ]
     },
     {
-      "username": "Anubhav0960",
-      "club": "Blundering Buddies",
-      "points": 2,
-      "mcasPlayed": 1,
-      "eventPoints": [
-        {
-          "arenaId": "31118732",
-          "points": 2
-        }
-      ]
-    },
-    {
       "username": "ArianaCapasso",
       "club": "Blundering Buddies",
       "points": 2,
@@ -6423,18 +6994,6 @@
       ]
     },
     {
-      "username": "athan_klb",
-      "club": "Blundering Buddies",
-      "points": 2,
-      "mcasPlayed": 1,
-      "eventPoints": [
-        {
-          "arenaId": "31071472",
-          "points": 2
-        }
-      ]
-    },
-    {
       "username": "Banana-Jet",
       "club": "Blundering Buddies",
       "points": 2,
@@ -6454,6 +7013,18 @@
       "eventPoints": [
         {
           "arenaId": "31155328",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "Beastlegit",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 2
         }
       ]
@@ -6495,6 +7066,18 @@
       ]
     },
     {
+      "username": "bmatematyk",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "BurningGold",
       "club": "Blundering Buddies",
       "points": 2,
@@ -6502,6 +7085,18 @@
       "eventPoints": [
         {
           "arenaId": "31319705",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "CheesePlayer4321",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 2
         }
       ]
@@ -6602,6 +7197,18 @@
       "eventPoints": [
         {
           "arenaId": "31319705",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "deyaan1608",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 2
         }
       ]
@@ -6715,6 +7322,18 @@
       ]
     },
     {
+      "username": "faithoverfear89",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "famouskeed",
       "club": "Blundering Buddies",
       "points": 2,
@@ -6722,6 +7341,18 @@
       "eventPoints": [
         {
           "arenaId": "31118732",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "FARID28MARZOUGI",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 2
         }
       ]
@@ -6739,6 +7370,18 @@
       ]
     },
     {
+      "username": "flyxloccc",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "forkk99",
       "club": "Blundering Buddies",
       "points": 2,
@@ -6746,6 +7389,18 @@
       "eventPoints": [
         {
           "arenaId": "31319705",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "frskz",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 2
         }
       ]
@@ -6798,6 +7453,18 @@
       "eventPoints": [
         {
           "arenaId": "31071472",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "Haziel_Ajedrez",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 2
         }
       ]
@@ -6867,6 +7534,30 @@
       ]
     },
     {
+      "username": "Ishan_Patel_13",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "Its_Cboy",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "jacondemuka",
       "club": "Blundering Buddies",
       "points": 2,
@@ -6922,6 +7613,30 @@
       "eventPoints": [
         {
           "arenaId": "31155328",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "KIYOTAKA-SISODIA",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "KMatija2015",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 2
         }
       ]
@@ -7066,6 +7781,18 @@
       "eventPoints": [
         {
           "arenaId": "31181063",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "milankozlovsky",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 2
         }
       ]
@@ -7303,6 +8030,18 @@
       ]
     },
     {
+      "username": "Psg-Poke",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "RahulllGandhiiii",
       "club": "Blundering Buddies",
       "points": 2,
@@ -7443,6 +8182,18 @@
       ]
     },
     {
+      "username": "soniya_2809",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "T3mP3sT4_F1eR4",
       "club": "Blundering Buddies",
       "points": 2,
@@ -7551,6 +8302,18 @@
       ]
     },
     {
+      "username": "yashsingh390",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 2
+        }
+      ]
+    },
+    {
       "username": "Yusufyigit26",
       "club": "Blundering Buddies",
       "points": 2,
@@ -7558,6 +8321,18 @@
       "eventPoints": [
         {
           "arenaId": "31118732",
+          "points": 2
+        }
+      ]
+    },
+    {
+      "username": "Zihao721",
+      "club": "Blundering Buddies",
+      "points": 2,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 2
         }
       ]
@@ -7594,18 +8369,6 @@
       "eventPoints": [
         {
           "arenaId": "31357703",
-          "points": 1
-        }
-      ]
-    },
-    {
-      "username": "Terms-of-service67",
-      "club": "Blundering Buddies",
-      "points": 1,
-      "mcasPlayed": 1,
-      "eventPoints": [
-        {
-          "arenaId": "31319705",
           "points": 1
         }
       ]
@@ -7858,8 +8621,12 @@
       "username": "AthulKrishnan88",
       "club": "Blundering Buddies",
       "points": 0,
-      "mcasPlayed": 1,
+      "mcasPlayed": 2,
       "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 0
+        },
         {
           "arenaId": "31181063",
           "points": 0
@@ -8371,6 +9138,30 @@
       ]
     },
     {
+      "username": "FtWorthHawkeye",
+      "club": "Blundering Buddies",
+      "points": 0,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "username": "GanjaGanji",
+      "club": "Blundering Buddies",
+      "points": 0,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 0
+        }
+      ]
+    },
+    {
       "username": "garyken",
       "club": "Blundering Buddies",
       "points": 0,
@@ -8543,6 +9334,18 @@
       ]
     },
     {
+      "username": "Iskandar707",
+      "club": "Blundering Buddies",
+      "points": 0,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 0
+        }
+      ]
+    },
+    {
       "username": "itadoriyougi",
       "club": "Blundering Buddies",
       "points": 0,
@@ -8562,6 +9365,18 @@
       "eventPoints": [
         {
           "arenaId": "31118732",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "username": "J02E8",
+      "club": "Blundering Buddies",
+      "points": 0,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 0
         }
       ]
@@ -8626,6 +9441,42 @@
       "eventPoints": [
         {
           "arenaId": "31319705",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "username": "kashiashwin",
+      "club": "Blundering Buddies",
+      "points": 0,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "username": "KingoRaj",
+      "club": "Blundering Buddies",
+      "points": 0,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "username": "KRISHANM4LO",
+      "club": "Blundering Buddies",
+      "points": 0,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 0
         }
       ]
@@ -8854,18 +9705,6 @@
       "eventPoints": [
         {
           "arenaId": "31357703",
-          "points": 0
-        }
-      ]
-    },
-    {
-      "username": "mohammadjavad144",
-      "club": "Blundering Buddies",
-      "points": 0,
-      "mcasPlayed": 1,
-      "eventPoints": [
-        {
-          "arenaId": "31071472",
           "points": 0
         }
       ]
@@ -9431,6 +10270,18 @@
       ]
     },
     {
+      "username": "Sulfish",
+      "club": "Blundering Buddies",
+      "points": 0,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 0
+        }
+      ]
+    },
+    {
       "username": "TaeheeChang",
       "club": "Blundering Buddies",
       "points": 0,
@@ -9450,6 +10301,18 @@
       "eventPoints": [
         {
           "arenaId": "31155328",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "username": "Tassoby",
+      "club": "Blundering Buddies",
+      "points": 0,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 0
         }
       ]
@@ -9538,6 +10401,18 @@
       "eventPoints": [
         {
           "arenaId": "4631081",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "username": "Top_Mikhail",
+      "club": "Blundering Buddies",
+      "points": 0,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 0
         }
       ]
@@ -9634,6 +10509,18 @@
       "eventPoints": [
         {
           "arenaId": "31071472",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "username": "vijayrathod9",
+      "club": "Blundering Buddies",
+      "points": 0,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
           "points": 0
         }
       ]
@@ -9747,6 +10634,18 @@
       ]
     },
     {
+      "username": "Zaldrizez",
+      "club": "Blundering Buddies",
+      "points": 0,
+      "mcasPlayed": 1,
+      "eventPoints": [
+        {
+          "arenaId": "31246238",
+          "points": 0
+        }
+      ]
+    },
+    {
       "username": "ZazzyTV",
       "club": "Blundering Buddies",
       "points": 0,
@@ -9772,727 +10671,631 @@
     }
   ],
   "latestMca": {
-    "arenaId": "31155328",
-    "file": "blundering-buddies-bullet-1-0-unrated-multiclub-31155328.csv",
-    "label": "1|0 Bullet",
-    "playersTracked": 119,
-    "totalPoints": 5077,
+    "arenaId": "31246238",
+    "file": "blundering-buddies-blitz-3-0-unrated-multiclub-31246238.csv",
+    "label": "3|0 Blitz",
+    "playersTracked": 103,
+    "totalPoints": 1463,
     "players": [
       {
-        "username": "maximgovorukha",
-        "points": 802,
+        "username": "SMWasi",
+        "points": 144,
         "mcasPlayed": 1,
         "title": ""
       },
       {
         "username": "Rooketamine",
-        "points": 590,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "harsh_d7",
-        "points": 368,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "balze_end1337",
-        "points": 261,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "rishisetia",
-        "points": 250,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "ManuDavid2910",
-        "points": 247,
-        "mcasPlayed": 1,
-        "title": "FM"
-      },
-      {
-        "username": "yepip83702",
-        "points": 172,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "NoOneKnowsM3",
-        "points": 134,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Sujoymsure987",
-        "points": 131,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Fragment_of_Luminosity",
-        "points": 128,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "JoaoFelipeSP",
-        "points": 121,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "jotafortuna",
-        "points": 121,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "altneeder",
-        "points": 95,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "MaguireistheGOAT1",
-        "points": 95,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "winhoninter",
-        "points": 92,
-        "mcasPlayed": 1,
-        "title": "CM"
-      },
-      {
-        "username": "LOKE_KANDO",
-        "points": 82,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "wenhoh",
-        "points": 80,
+        "points": 106,
         "mcasPlayed": 1,
         "title": ""
       },
       {
         "username": "EzraBridger04",
-        "points": 72,
+        "points": 87,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "robdprof",
-        "points": 65,
+        "username": "Finance_Dragon",
+        "points": 71,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "NobitaNobi2197",
-        "points": 59,
+        "username": "rishisetia",
+        "points": 70,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "Ancient_chess_master23",
-        "points": 56,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Overall_Focus1729",
-        "points": 55,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Flame-of-Udun",
-        "points": 52,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Player_505",
-        "points": 51,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "iwannaplay-blitz",
-        "points": 44,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "GMAnmolSrijan007",
-        "points": 40,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "JanneHyytiainen",
-        "points": 40,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "RatPenat001",
-        "points": 40,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Hanrui-67",
-        "points": 39,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "NoMercySerob",
-        "points": 38,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "chrissy2001",
-        "points": 37,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "MGenius_0110",
-        "points": 34,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "LORD0956",
-        "points": 33,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Shiladitya2309",
-        "points": 30,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Harith_Raj33",
-        "points": 27,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "nishkmistry",
-        "points": 27,
+        "username": "yagz0r76",
+        "points": 70,
         "mcasPlayed": 1,
         "title": ""
       },
       {
         "username": "TheBlundererGame",
-        "points": 27,
+        "points": 51,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "TrojanGMz",
-        "points": 25,
+        "username": "IM_Victorious",
+        "points": 44,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "jsilvestri",
-        "points": 21,
+        "username": "mcCoach06",
+        "points": 44,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "I_like_TomJerry",
-        "points": 20,
+        "username": "AymanRen7",
+        "points": 36,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "WoodenRanks",
-        "points": 20,
+        "username": "Dexnielbague",
+        "points": 34,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "CalinRobertToma",
-        "points": 19,
+        "username": "viorelizvoru",
+        "points": 33,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "GM_MASTERYCS",
-        "points": 19,
+        "username": "dusselduck1934",
+        "points": 31,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "gabriel_55",
-        "points": 17,
+        "username": "LORD0956",
+        "points": 30,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "GoatASRoma",
-        "points": 17,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "MinhQuan_RuyLopez",
-        "points": 15,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Mihirrm",
-        "points": 14,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "BANANAFLABS2",
-        "points": 13,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "GM_Mohamed_Saber",
-        "points": 13,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "MyFatherIsMyHero",
-        "points": 13,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "SpeedoCard1359",
-        "points": 13,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Faboclutch",
-        "points": 12,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Vivdpro77",
-        "points": 12,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "cirrusRS22",
-        "points": 11,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Dominicmyladoor",
-        "points": 11,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "mallikrju",
-        "points": 11,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Parvesh-SenthilKumar",
-        "points": 10,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Amanchessbase57",
-        "points": 9,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "IndianChesssBhai",
-        "points": 9,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Kenil701",
-        "points": 9,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Utsav_Ranjan_hello",
-        "points": 8,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "1per4move",
-        "points": 7,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "GMaqoiddin",
-        "points": 7,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "SanjayBala107",
-        "points": 7,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Felipefeera",
-        "points": 6,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "maan_7_7_7",
-        "points": 6,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Steam-0",
-        "points": 6,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Blitzyra",
-        "points": 5,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "CoolAndrew_16",
-        "points": 5,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Khelani_2z8",
-        "points": 5,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "gidson-gta",
-        "points": 4,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "nursulton1611",
-        "points": 4,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "aevelie",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "AkoshShokirov",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "amjadhasan777",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Arjun-July",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "ASpros7",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Beastjee",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Etmir1",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "F16_xx8",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "fatherofmedicine2",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "GloriousArjun",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Haykverdyan2013yyy",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Jaloliddin_1201",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Jatin1006",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Kalashnikov-M134",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Marshall3906",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Might-U",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "SharpestGirl",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "tushkii02",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Yormani01",
-        "points": 2,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "sarvadnya02",
-        "points": 1,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Ankit_BlunderMaster",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "atilla1868",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Azharuddin1974",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "BossDawgGangster",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "consiglier364",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "COUNCIL_MEMBER_710",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "diegochuzi",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Drawish-18",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "DushyantBtwo",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "EndgameExpert-1",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "harmonfvx",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Honkyhanna",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "Johan355",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "KyoshiMike",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "larrycat1818",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "MIGHTYMIGHTYMIGHTYMIGHTY",
-        "points": 0,
-        "mcasPlayed": 1,
-        "title": ""
-      },
-      {
-        "username": "nice_gambitt",
-        "points": 0,
+        "username": "Edy_01",
+        "points": 29,
         "mcasPlayed": 1,
         "title": ""
       },
       {
         "username": "Pi_31415926535897932",
-        "points": 0,
+        "points": 27,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "raisangam",
-        "points": 0,
+        "username": "Utsav_Ranjan_hello",
+        "points": 27,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "Roushni_01",
-        "points": 0,
+        "username": "K1NG_SLAYER7",
+        "points": 26,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "samisverymid",
-        "points": 0,
+        "username": "Shiladitya2309",
+        "points": 25,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "tarunrv",
-        "points": 0,
+        "username": "Reti2Rumbl3",
+        "points": 24,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "The_AK_Gambit",
-        "points": 0,
+        "username": "JoaoFelipeSP",
+        "points": 23,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "TheSausageKiller",
-        "points": 0,
+        "username": "devg1901",
+        "points": 22,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "TheTaeK_com",
-        "points": 0,
+        "username": "roberthjgf",
+        "points": 21,
         "mcasPlayed": 1,
         "title": ""
       },
       {
-        "username": "unpia",
-        "points": 0,
+        "username": "AJchessPal",
+        "points": 18,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "edmar10",
+        "points": 18,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "AakashKajal18",
+        "points": 17,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "jsilvestri",
+        "points": 16,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "MaguireistheGOAT1",
+        "points": 16,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "harsh_d7",
+        "points": 14,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Parvesh-SenthilKumar",
+        "points": 14,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Zerowafala",
+        "points": 14,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "B_DHANANJAY_DJ",
+        "points": 12,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "KristianMamatan",
+        "points": 12,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "gabriel_55",
+        "points": 11,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Vivaaannnnnn",
+        "points": 11,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Hey_Jony",
+        "points": 10,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Samandarn",
+        "points": 10,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "altneeder",
+        "points": 9,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "entamack",
+        "points": 9,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Mohamedaliameen",
+        "points": 9,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "phenom1495",
+        "points": 9,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Plauns",
+        "points": 9,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "qeojw",
+        "points": 9,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "mohammadjavad144",
+        "points": 7,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Ranfloman",
+        "points": 7,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "jahbilly",
+        "points": 6,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "TheEssences",
+        "points": 6,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Abdel_Rahman_Majed",
+        "points": 5,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Dergruber",
+        "points": 5,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Jatiakbar",
+        "points": 5,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Odiljon-Sharipov",
+        "points": 5,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Ububy-fr",
+        "points": 5,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "utkarsh_hello",
+        "points": 5,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "1per4move",
+        "points": 4,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "hasMnaz",
+        "points": 4,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "HikariDavi",
+        "points": 4,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Ibraahem221",
+        "points": 4,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Johan355",
+        "points": 4,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Ph1l1pp_chess",
+        "points": 4,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "santoshBD67",
+        "points": 4,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "SaladTheFloof",
+        "points": 3,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "0vortexx",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Anubhav0960",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "athan_klb",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Beastlegit",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Blitzyra",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "bmatematyk",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "CheesePlayer4321",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "deyaan1608",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "faithoverfear89",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "FARID28MARZOUGI",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "flyxloccc",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "frskz",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Haziel_Ajedrez",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Ishan_Patel_13",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Its_Cboy",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "KIYOTAKA-SISODIA",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "KMatija2015",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "milankozlovsky",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Psg-Poke",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "soniya_2809",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Terms-of-service67",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "TheChessChampion5000",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Timetotellit",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "yashsingh390",
+        "points": 2,
         "mcasPlayed": 1,
         "title": ""
       },
       {
         "username": "yati-Kautilya",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Zakaria-1-Qureshi",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Zihao721",
+        "points": 2,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "AthulKrishnan88",
+        "points": 0,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Cristianlrojas",
+        "points": 0,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "FtWorthHawkeye",
+        "points": 0,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "GanjaGanji",
+        "points": 0,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Iskandar707",
+        "points": 0,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "J02E8",
+        "points": 0,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "kashiashwin",
+        "points": 0,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "KingoRaj",
+        "points": 0,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "KRISHANM4LO",
+        "points": 0,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "sonti9",
+        "points": 0,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Sulfish",
+        "points": 0,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Tassoby",
+        "points": 0,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Top_Mikhail",
+        "points": 0,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "vijayrathod9",
+        "points": 0,
+        "mcasPlayed": 1,
+        "title": ""
+      },
+      {
+        "username": "Zaldrizez",
         "points": 0,
         "mcasPlayed": 1,
         "title": ""
       }
     ]
   },
-  "updatedAt": "2026-11-29T06:03:11.590Z"
+  "updatedAt": "2026-12-20T18:52:07.983Z"
 }
