@@ -1,15 +1,30 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-23T18:59:10.677Z",
+  "updatedAt": "2026-12-24T01:28:13.630Z",
   "weekStartedAt": "2026-12-20T00:00:00.000Z",
   "weekEndsAt": "2026-12-27T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
   "minimumAccountAgeDays": 90,
   "minimumGamesPerCountedFormat": 100,
-  "checkedMembers": 5280,
-  "failedMembers": 20,
-  "eligibleMembers": 4879,
+  "checkedMembers": 5292,
+  "failedMembers": 9,
+  "eligibleMembers": 4881,
   "players": [
+    {
+      "username": "rex-knight",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/170612079.44ff0cbb.200x200o.7a0805053bf1.jpg",
+      "profileUrl": "https://www.chess.com/member/Rex-Knight",
+      "totalChange": 344,
+      "rapidChange": 66,
+      "blitzChange": 249,
+      "bulletChange": 29,
+      "rapidStartRating": 880,
+      "blitzStartRating": 522,
+      "bulletStartRating": 283,
+      "rapidCurrentRating": 946,
+      "blitzCurrentRating": 771,
+      "bulletCurrentRating": 312
+    },
     {
       "username": "truthseeker007",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/68461902.9137cb44.200x200o.1296b5497ba5.jpg",
@@ -39,21 +54,6 @@
       "rapidCurrentRating": 1143,
       "blitzCurrentRating": 1227,
       "bulletCurrentRating": 842
-    },
-    {
-      "username": "rex-knight",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/170612079.44ff0cbb.200x200o.7a0805053bf1.jpg",
-      "profileUrl": "https://www.chess.com/member/Rex-Knight",
-      "totalChange": 299,
-      "rapidChange": 66,
-      "blitzChange": 233,
-      "bulletChange": 0,
-      "rapidStartRating": 880,
-      "blitzStartRating": 522,
-      "bulletStartRating": 283,
-      "rapidCurrentRating": 946,
-      "blitzCurrentRating": 755,
-      "bulletCurrentRating": 283
     },
     {
       "username": "idiotsandwhich3",
@@ -86,19 +86,19 @@
       "bulletCurrentRating": 955
     },
     {
-      "username": "iskandar-12",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/233919317.e8b5350a.200x200o.f398ee86d174.jpg",
-      "profileUrl": "https://www.chess.com/member/Iskandar-12",
+      "username": "saurab2002",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/310385781.ae50f11e.200x200o.628b6e079422.jpg",
+      "profileUrl": "https://www.chess.com/member/SAURAB2002",
       "totalChange": 258,
-      "rapidChange": 0,
-      "blitzChange": 258,
-      "bulletChange": 0,
-      "rapidStartRating": 1215,
-      "blitzStartRating": 1248,
-      "bulletStartRating": 746,
-      "rapidCurrentRating": 1215,
-      "blitzCurrentRating": 1506,
-      "bulletCurrentRating": 746
+      "rapidChange": 100,
+      "blitzChange": -7,
+      "bulletChange": 165,
+      "rapidStartRating": 1537,
+      "blitzStartRating": 1319,
+      "bulletStartRating": 938,
+      "rapidCurrentRating": 1637,
+      "blitzCurrentRating": 1312,
+      "bulletCurrentRating": 1103
     },
     {
       "username": "jetinate",
@@ -114,21 +114,6 @@
       "rapidCurrentRating": 2160,
       "blitzCurrentRating": 2201,
       "bulletCurrentRating": 2502
-    },
-    {
-      "username": "saurab2002",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/310385781.ae50f11e.200x200o.628b6e079422.jpg",
-      "profileUrl": "https://www.chess.com/member/SAURAB2002",
-      "totalChange": 250,
-      "rapidChange": 92,
-      "blitzChange": -7,
-      "bulletChange": 165,
-      "rapidStartRating": 1537,
-      "blitzStartRating": 1319,
-      "bulletStartRating": 938,
-      "rapidCurrentRating": 1629,
-      "blitzCurrentRating": 1312,
-      "bulletCurrentRating": 1103
     },
     {
       "username": "its_cboy",
@@ -159,6 +144,21 @@
       "rapidCurrentRating": 946,
       "blitzCurrentRating": 831,
       "bulletCurrentRating": 723
+    },
+    {
+      "username": "shlok_vyas369",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/340944053.c5b4a958.200x200o.61aa4b88f6ef.jpg",
+      "profileUrl": "https://www.chess.com/member/shlok_vyas369",
+      "totalChange": 237,
+      "rapidChange": 190,
+      "blitzChange": 0,
+      "bulletChange": 47,
+      "rapidStartRating": 1468,
+      "blitzStartRating": 952,
+      "bulletStartRating": 1133,
+      "rapidCurrentRating": 1658,
+      "blitzCurrentRating": 952,
+      "bulletCurrentRating": 1180
     }
   ]
 }
