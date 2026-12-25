@@ -1,14 +1,14 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-24T18:43:45.013Z",
+  "updatedAt": "2026-12-25T01:19:20.817Z",
   "weekStartedAt": "2026-12-20T00:00:00.000Z",
   "weekEndsAt": "2026-12-27T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
   "minimumAccountAgeDays": 90,
   "minimumGamesPerCountedFormat": 100,
-  "checkedMembers": 5283,
-  "failedMembers": 18,
-  "eligibleMembers": 4879,
+  "checkedMembers": 5279,
+  "failedMembers": 21,
+  "eligibleMembers": 4878,
   "players": [
     {
       "username": "its_cboy",
@@ -29,15 +29,15 @@
       "username": "rex-knight",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/170612079.44ff0cbb.200x200o.7a0805053bf1.jpg",
       "profileUrl": "https://www.chess.com/member/Rex-Knight",
-      "totalChange": 397,
+      "totalChange": 365,
       "rapidChange": 66,
-      "blitzChange": 257,
+      "blitzChange": 225,
       "bulletChange": 74,
       "rapidStartRating": 880,
       "blitzStartRating": 522,
       "bulletStartRating": 283,
       "rapidCurrentRating": 946,
-      "blitzCurrentRating": 779,
+      "blitzCurrentRating": 747,
       "bulletCurrentRating": 357
     },
     {
@@ -116,6 +116,21 @@
       "bulletCurrentRating": 1068
     },
     {
+      "username": "banechesslive",
+      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
+      "profileUrl": "https://www.chess.com/member/BaneChessLive",
+      "totalChange": 281,
+      "rapidChange": 0,
+      "blitzChange": 1,
+      "bulletChange": 280,
+      "rapidStartRating": 1765,
+      "blitzStartRating": 1379,
+      "bulletStartRating": 928,
+      "rapidCurrentRating": 1765,
+      "blitzCurrentRating": 1380,
+      "bulletCurrentRating": 1208
+    },
+    {
       "username": "error938",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/520865883.48e2c5dd.200x200o.2d0214e52300.png",
       "profileUrl": "https://www.chess.com/member/Error938",
@@ -144,21 +159,6 @@
       "rapidCurrentRating": 956,
       "blitzCurrentRating": 850,
       "bulletCurrentRating": 731
-    },
-    {
-      "username": "banechesslive",
-      "avatar": "https://www.chess.com/bundles/web/images/user-image.007dad08.svg",
-      "profileUrl": "https://www.chess.com/member/BaneChessLive",
-      "totalChange": 273,
-      "rapidChange": 0,
-      "blitzChange": 1,
-      "bulletChange": 272,
-      "rapidStartRating": 1765,
-      "blitzStartRating": 1379,
-      "bulletStartRating": 928,
-      "rapidCurrentRating": 1765,
-      "blitzCurrentRating": 1380,
-      "bulletCurrentRating": 1200
     }
   ]
 }
