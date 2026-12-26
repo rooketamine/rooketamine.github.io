@@ -1,14 +1,14 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-26T17:39:54.426Z",
+  "updatedAt": "2026-12-26T21:49:05.548Z",
   "weekStartedAt": "2026-12-20T00:00:00.000Z",
   "weekEndsAt": "2026-12-27T00:00:00.000Z",
   "resetRule": "Every Sunday at 00:00 UTC",
   "minimumAccountAgeDays": 90,
   "minimumGamesPerCountedFormat": 100,
   "checkedMembers": 5285,
-  "failedMembers": 20,
-  "eligibleMembers": 4880,
+  "failedMembers": 22,
+  "eligibleMembers": 4882,
   "players": [
     {
       "username": "shlok_vyas369",
@@ -86,6 +86,21 @@
       "bulletCurrentRating": 842
     },
     {
+      "username": "delokf",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/537797513.0835dda8.200x200o.0065cbb69f97.png",
+      "profileUrl": "https://www.chess.com/member/delokF",
+      "totalChange": 360,
+      "rapidChange": 16,
+      "blitzChange": 57,
+      "bulletChange": 287,
+      "rapidStartRating": 1407,
+      "blitzStartRating": 1278,
+      "bulletStartRating": 1312,
+      "rapidCurrentRating": 1423,
+      "blitzCurrentRating": 1335,
+      "bulletCurrentRating": 1599
+    },
+    {
       "username": "error938",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/520865883.48e2c5dd.200x200o.2d0214e52300.png",
       "profileUrl": "https://www.chess.com/member/Error938",
@@ -144,21 +159,6 @@
       "rapidCurrentRating": 757,
       "blitzCurrentRating": 1277,
       "bulletCurrentRating": null
-    },
-    {
-      "username": "delokf",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/537797513.0835dda8.200x200o.0065cbb69f97.png",
-      "profileUrl": "https://www.chess.com/member/delokF",
-      "totalChange": 326,
-      "rapidChange": 8,
-      "blitzChange": 57,
-      "bulletChange": 261,
-      "rapidStartRating": 1407,
-      "blitzStartRating": 1278,
-      "bulletStartRating": 1312,
-      "rapidCurrentRating": 1415,
-      "blitzCurrentRating": 1335,
-      "bulletCurrentRating": 1573
     }
   ]
 }
